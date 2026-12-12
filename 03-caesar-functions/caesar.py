@@ -49,9 +49,8 @@ def encrypt(message: str,key: int) -> str:
 
 # calling the function for the ciphertext part
 # storing the encyrpted message into a variable
-ciphertext = encrypt(message,key)
-print("THE CIPHERTEXT :",ciphertext)
-
+ciphertext :str = encrypt(message,key)
+print("Ciphertext :",ciphertext)
 
 #calling the function for the actual message /decryption
 #plain_text: str = encrypt(ciphertext,-key) passing the already encrypted message and the negative of key to decrypt it
@@ -61,8 +60,8 @@ def decrypt(ciphertext: str, key: int) -> str:
     return encrypt(ciphertext, -key)
 
 
-plain_text = decrypt(ciphertext,key)
-print("THE PLAIN TEXT :",plain_text)
+plain_text :str = decrypt(ciphertext,key)
+print("Plaintext:",plain_text)
 
 
 assert plain_text == message
